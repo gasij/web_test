@@ -40,6 +40,8 @@ def driver():
     options.add_argument("--disable-software-rasterizer")
     options.add_argument("--window-size=1920,1080")
     options.add_argument("--remote-debugging-port=0")
+    # eager = ждём DOMContentLoaded, не полную загрузку — меньше таймаутов на медленных страницах
+    options.page_load_strategy = "eager"
     service = Service(ChromeDriverManager(cache_manager=_driver_cache).install())
     browser = webdriver.Chrome(service=service, options=options)
     browser.implicitly_wait(config.IMPLICIT_WAIT)

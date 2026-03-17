@@ -16,4 +16,4 @@ HEROKUAPP_COOKIES = "https://the-internet.herokuapp.com/"
 
 # Таймауты (секунды)
 IMPLICIT_WAIT = 10
-PAGE_LOAD_TIMEOUT = 30
+PAGE_LOAD_TIMEOUT = 60

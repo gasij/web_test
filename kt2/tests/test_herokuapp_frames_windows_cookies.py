@@ -15,7 +15,10 @@ class TestHerokuappFrames:
 
     def test_iframe_edit_text(self, driver):
         """Переход на страницу Frames -> iFrame, ввод текста в редакторе внутри iframe."""
+        # Страница с TinyMCE может грузиться долго — увеличиваем таймаут для этого get
+        driver.set_page_load_timeout(60)
         driver.get(config.HEROKUAPP_IFRAME)
+        driver.set_page_load_timeout(config.PAGE_LOAD_TIMEOUT)
         # Переключение в iframe по id
         iframe = WebDriverWait(driver, config.IMPLICIT_WAIT).until(
             EC.presence_of_element_located((By.ID, "mce_0_ifr"))

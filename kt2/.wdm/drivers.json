@@ -1,0 +1,10 @@
+{
+    "mac64_chromedriver_114.0.5735.90_for_": {
+        "timestamp": "17/03/2026",
+        "binary_path": "/Users/soprano/codework/kt_test/.wdm/drivers/chromedriver/mac64/114.0.5735.90/chromedriver"
+    },
+    "mac64_chromedriver_146.0.7680.80_for_146.0.7680": {
+        "timestamp": "17/03/2026",
+        "binary_path": "/Users/soprano/codework/kt_test/.wdm/drivers/chromedriver/mac64/146.0.7680.80/chromedriver-mac-arm64/chromedriver"
+    }
+}
